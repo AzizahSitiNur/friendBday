@@ -1,0 +1,256 @@
+.container {
+  width: 320px;
+  height: 398px;
+  margin: auto;
+  text-align: center;
+  background-color: #FFE3E1;
+  padding: 0px;
+  font-family: 'Press Start 2P', cursive;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  margin-top: 100px;
+}
+
+.header h1{
+  font-size: 16px;
+  color: #FEF2F4;
+  margin: 10px;
+  line-height: 10px;
+}
+
+.header{
+  width: 320px;
+  height: 30px;
+  padding: auto;
+  margin: auto;
+  background-color: #D76C82;
+  box-sizing: border-box;
+  margin-right: auto;
+  display: flex;
+  margin-top: auto;
+}
+
+/* Container for index*/
+
+.gambar{
+  margin-top: -10px;
+  position: relative;
+  right:18px;
+  width: 242px;
+  height: 242px;
+}
+
+.container-index p{
+  font-size: 20px;
+  color: #000000;
+  font-family: 'Press Start 2P', cursive;
+  font-weight: bold;
+  text-align: center;
+  padding: auto;
+  margin: auto;
+  margin-top: -15px;
+  margin-bottom: 10px;
+}
+
+#btn-strt, #decorate, #btn-save {
+  border-radius: 14px;
+  padding: auto; 
+  background-color: #FEF2F4;
+  border-color: #D76C82;
+  font-family: 'press start 2p', cursive;
+  font-size: 20px;
+  margin: 10px;
+}
+
+#btn-strt:hover, #decorate:hover, #btn-save:hover {
+  background-color: #D76C82;
+  color: #FEF2F4;
+  cursor: pointer;
+}
+
+/* Container for countdown */
+.container-body p{
+  font-size: 18px;
+  color: #000000;
+  font-family: 'Press Start 2P', cursive;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 10px;
+  padding: 20px;
+  margin: auto;
+  
+}
+
+#cntdwn {
+  font-size: 25px;
+  color: #000000;
+  background-color: #ffffff;
+  margin: 5px;
+  margin-bottom: 20px;
+  padding: 40px;
+  border-radius: 5px;
+  font-family:'Orbitron', sans-serif;
+}
+
+#btn-back {
+  border-radius: 14px;
+  padding: auto; 
+  background-color: #FEF2F4;
+  border-color: #AF3E3E;
+  font-family: 'press start 2p', cursive;
+  font-size: 20px;
+  margin: 10px;
+}
+
+#btn-back:hover {
+  background-color: #AF3E3E;
+  color: #FEF2F4;
+  cursor: pointer;
+}
+
+/* Container for decoration */
+#preview{
+  width: 300px;
+  background-color: #ffffff;
+  margin: auto;
+  margin-bottom: 10px;
+  box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.1);
+  margin-top: -10px;
+  border-radius:5px ;
+  min-height: 100px;
+}
+
+#slot-cake, #slot-cream, #slot-topping {
+  width: 300px;
+  min-height: 100px;
+  margin: auto;
+  margin-bottom: 10px;
+  margin-top: -58px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.fix-cake{
+  position: absolute;
+  margin: auto;
+  align-items: center;
+  z-index: 1;
+}
+
+.fix-cream{
+  position: absolute;
+  margin: auto;
+  align-items: center;
+  z-index: 2;
+}
+
+.fix-topping{
+  position: absolute;
+  margin: auto;
+  align-items: center;
+  z-index: 3;
+}
+
+.slot {
+  position: absolute; /* biar bisa tumpuk */
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+#category button{
+  border-radius: 100px;
+  padding: 5px;
+  font-size: 20px;
+  font-family: 'Press Start 2P', cursive;
+  text-align: center;
+  background-color: #FEF2F4;
+  border-color: #ffffff;
+  cursor: pointer;
+  margin-bottom: 7px;
+  justify-content: center;
+  align-items: center;
+}
+
+#category button:hover {
+  background-color: #D76C82;
+  color: #FEF2F4;
+}
+
+#items{
+  background-color: #ffb3c8;
+  width: auto;
+  height: auto;
+  margin: auto;
+  border-radius: 10px;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.1);
+  display: flex;
+}
+
+#items img{
+  width: 71px;
+  height: 71px;
+  margin: auto;
+  cursor: pointer;
+  display:flex;
+  align-items: center;
+  justify-content: center;
+  padding: auto;
+  filter: drop-shadow(10px 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+#surat{
+  width:50px;
+  height:auto;
+  margin: 10px;
+  position: relative;
+  left: 129px;
+  top: -10px;
+  filter: drop-shadow(10px 2px 4px rgba(0, 0, 0, 0.2));
+  cursor: pointer;
+}
+
+#popup{
+  display: none;
+  position: fixed;
+  top: 10px;
+  left: auto;
+  width: 320px;
+  height: auto;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+}
+
+#popup p {
+  background-color: #fcc6d5;
+  padding: 10px;
+  border-radius: 15px;
+  color: #000000;
+  font-family: 'Press Start 2P', cursive;
+  font-size: 15px;
+  text-align: center;
+}
+
+.container-final p{
+  font-size: 18px;
+  color: #000000;
+  font-family: 'Press Start 2P', cursive;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 0px;
+  padding: auto;
+  margin: auto;
+}
+
+#cake-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}

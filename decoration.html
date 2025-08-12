@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UR BIRTHDAY</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>UR BIRTHDAY</h1>
+        </div>
+        <div class="container-body">
+            <p>It's Decorate Time!</p>
+            <div id="preview"  ondrop="dropHandler(event)" ondragover="dragoverHandler(event)">
+                <div id="slot-cake" class="slot"></div>
+                <div id="slot-cream" class="slot"></div>
+                <div id="slot-topping" class="slot"></div>
+            </div>
+            <div id="category">
+                <button onclick="showCategory('cake')" class="cake">Cake</button>
+                <button onclick="showCategory('cream')" class="cream">Cream</button>
+                <button onclick="showCategory('topping')" class="topping">Topping</button>
+            </div>
+            <div id="items">
+                <!-- Cake -->
+                <img id="cake1" src=".\image\kuePlain.png" alt="Plain Cake" class="item cake" draggable="true" ondragstart="dragstartHandler(event)" style="display: none;">
+                <img id="cake2" src=".\image\kueRedvelvet.png" alt="Red Velvet Cake" class="item cake" draggable="true" ondragstart="dragstartHandler(event)" style="display: none;">
+                <img id="cake3" src=".\image\kueMatcha.png" alt="Matcha Cake" class="item cake" draggable="true" ondragstart="dragstartHandler(event)" style="display: none;">
+                <img id="cake4" src=".\image\kueChoco.png" alt="Choco Cake" class="item cake" draggable="true" ondragstart="dragstartHandler(event)" style="display: none;">
+                <!-- Cream -->
+                <img id="cream1" src=".\image\vanillaTop.png" alt="Cream Vanilla" class="item cream" draggable="true" ondragstart="dragstartHandler(event)" style="display: none;">
+                <img id="cream2" src=".\image\pinkTop.png" alt="Cream Strawberry" class="item cream" draggable="true" ondragstart="dragstartHandler(event)" style="display: none;">
+                <img id="cream3" src=".\image\matchaTop.png" alt="Cream Matcha" class="item cream" draggable="true" ondragstart="dragstartHandler(event)" style="display: none;">
+                <img id="cream4" src=".\image\chocoTop.png" alt="Cream Chocolate" class="item cream" draggable="true" ondragstart="dragstartHandler(event)" style="display: none;">
+                <!--Topping-->
+                <img id="toping1" src=".\image\strawberry.png" alt="Strawberry" class="item topping" draggable="true" ondragstart="dragstartHandler(event)" style="display: none;">
+                <img id="toping2" src=".\image\dango.png" alt="Dango" class="item topping" draggable="true" ondragstart="dragstartHandler(event)" style="display: none;">
+                <img id="toping3" src=".\image\blueberry.png" alt="Blueberry" class="item topping" draggable="true" ondragstart="dragstartHandler(event)" style="display: none;">
+                <img id="toping4" src=".\image\oreo.png" alt="Oreo" class="item topping" draggable="true" ondragstart="dragstartHandler(event)" style="display: none;">
+            </div>
+            <button id="btn-save">Save</button>
+            <button id="btn-back">Back</button>
+        </div>
+   
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
