@@ -1,13 +1,13 @@
 .container {
   width: 320px;
   height: 398px;
-  margin: auto;
+  margin: 0px;
   text-align: center;
   background-color: #FFE3E1;
   padding: 0px;
   font-family: 'Press Start 2P', cursive;
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-  margin-top: 100px;
+  margin-top: 0px;
 }
 
 .header h1{
@@ -15,6 +15,24 @@
   color: #FEF2F4;
   margin: 10px;
   line-height: 10px;
+}
+
+#close {
+  width: 30px;
+  height: auto;
+  position: absolute;
+  top: 9px;
+  right: 10px;
+  cursor: pointer;
+}
+
+#minimize {
+  width: 30px;
+  height: auto;
+  position: absolute;
+  top: 8px;
+  right: 40px;
+  cursor: pointer;
 }
 
 .header{
@@ -116,26 +134,30 @@
   box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.1);
   margin-top: -10px;
   border-radius:5px ;
-  min-height: 100px;
+  min-height: 130px;
+  align-items: center;
+  justify-content: center;
+  display: flex;
 }
 
 #slot-cake, #slot-cream, #slot-topping {
   width: 300px;
-  min-height: 100px;
+  min-height: 130px;
   margin: auto;
   margin-bottom: 10px;
   margin-top: -58px;
   display: flex;
   justify-content: center;
   align-items: center;
+  
 }
-
 
 .fix-cake{
   position: absolute;
   margin: auto;
   align-items: center;
   z-index: 1;
+  
 }
 
 .fix-cream{
@@ -227,7 +249,7 @@
 
 #popup p {
   background-color: #fcc6d5;
-  padding: 10px;
+  padding: 3px;
   border-radius: 15px;
   color: #000000;
   font-family: 'Press Start 2P', cursive;

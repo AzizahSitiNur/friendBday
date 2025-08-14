@@ -52,17 +52,6 @@ function showCategory(category) {
     });
 }
 
-function toggleItem(){
-    const items = document.querySelectorAll('.item');
-    items.forEach(item => {
-        if (item.style.display === 'none') {
-            item.style.display = 'inline';
-        } else {
-            item.style.display = 'none';
-        }
-    });
-}
-
 function dragstartHandler(ev) {
   ev.dataTransfer.setData("text", ev.target.id);
 }
@@ -82,7 +71,8 @@ function dropHandler(ev) {
   dragElement.classList.add(".fix-cake");
   dragElement.style.width = "105px";
   dragElement.style.height = "auto";
-  dragElement.style.right = "32%";
+  dragElement.style.right = "auto";
+    dragElement.style.top = "auto";
     
   if (dragElement.classList.contains("cake")){
     dragElement.classList.add("fix-cake");
@@ -180,4 +170,21 @@ surat.addEventListener('click', () => {
         popup.style.display = 'none';
     }, 15000); // Popup akan muncul selama 10 detik
 });
+
+ const remote = require('electron').remote;
+
+  document.getElementById("min-btn").addEventListener("click", function (e) {
+       var window = remote.getCurrentWindow();
+       window.minimize(); 
+  });
+
+  document.getElementById("max-btn").addEventListener("click", function (e) {
+       var window = remote.getCurrentWindow();
+       if (!window.isMaximized()) {
+           window.maximize();          
+       } else {
+           window.unmaximize();
+       }
+  });
+
 
